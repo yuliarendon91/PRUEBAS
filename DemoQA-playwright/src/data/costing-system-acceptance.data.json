@@ -1,0 +1,70 @@
+{
+  "description": "📊 Datos de configuración para test de Costing System Acceptance",
+  "version": "1.0",
+  "environments": {
+    "alpha": {
+      "enabled": true,
+      "sqlSetup": {
+        "required": true,
+        "description": "Ejecutar enableMarginPhase1() antes de la prueba"
+      }
+    },
+    "beta": {
+      "enabled": true,
+      "sqlSetup": {
+        "required": true,
+        "description": "Ejecutar enableMarginPhase1() antes de la prueba"
+      }
+    },
+    "prod": {
+      "enabled": false,
+      "reason": "No ejecutar en producción - solo ambientes de prueba"
+    }
+  },
+  "waitTimes": {
+    "description": "Tiempos de espera personalizados (ms)",
+    "afterNavigation": 2000,
+    "afterGridFilter": 1500,
+    "afterExpand": 1500,
+    "afterAccept": 3000,
+    "betweenRetries": 2000
+  },
+  "retryConfig": {
+    "maxRetries": 2,
+    "description": "Número máximo de reintentos por acción"
+  },
+  "prerequisiteTest": {
+    "name": "po-receiving-flowers",
+    "description": "Test que crea PO requerida",
+    "requiredSteps": [
+      "Login",
+      "Crear PO en New PO",
+      "Agregar Landed Cost",
+      "Receiving del PO",
+      "Validaciones decimales"
+    ]
+  },
+  "expectedResults": {
+    "successMessage": "Purchase orders have been accepted successfull",
+    "costingGroupFormat": "Formato esperado capturado desde grid"
+  },
+  "screenshots": {
+    "enabled": true,
+    "steps": [
+      "01-login",
+      "02-navigation-to-costing",
+      "03-product-tab-selected",
+      "04-grid-filtered",
+      "05-order-expanded",
+      "06-costing-group-captured",
+      "07-accept-clicked",
+      "08-success-message"
+    ]
+  },
+  "testMetadata": {
+    "author": "QA Team",
+    "created": "2025-02-01",
+    "trackingDocument": "output/005-costing-system-acceptance.md",
+    "jiraTicket": "TBD"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "valid": {
+    "username": "jrendon",
+    "password": "jrendonmbb",
+    "expectedUrl": "/Main.aspx"
+  },
+  "invalidCredentials": {
+    "username": "usuario_invalido",
+    "password": "password_incorrecta",
+    "expectedError": "Invalid Log Info. Please Try Again"
+  },
+  "invalidUsername": {
+    "username": "usuario_no_existe",
+    "password": "jrendonmbb",
+    "expectedError": "Invalid Log Info. Please Try Again"
+  },
+  "invalidPassword": {
+    "username": "jrendon",
+    "password": "password_incorrecta",
+    "expectedError": "Invalid Log Info. Please Try Again"
+  },
+  "emptyFields": {
+    "username": "",
+    "password": "",
+    "expectedError": "Invalid Log Info. Please Try Again"
+  }
+}

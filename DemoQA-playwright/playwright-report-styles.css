@@ -1,0 +1,136 @@
+/* ============================================
+   ESTILOS PERSONALIZADOS - PLAYWRIGHT HTML REPORT
+   Mejoras para visualización de screenshots
+   ============================================ */
+
+/* Imágenes de attachments: TAMAÑO EXTRA GRANDE por defecto */
+.attachment-body img {
+  max-width: 100% !important;
+  width: 100% !important;
+  height: auto !important;
+  min-height: 600px !important;
+  cursor: zoom-in !important;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.3) !important;
+  border-radius: 8px !important;
+  margin: 20px auto !important;
+  display: block !important;
+  object-fit: contain !important;
+  background: #f5f5f5 !important;
+}
+
+/* Thumbnails de screenshots: MUCHO MÁS GRANDES */
+img[data-testid="test-result-image-attachment"],
+.chip img,
+.test-file-test img {
+  min-width: 800px !important;
+  min-height: 450px !important;
+  max-width: 100% !important;
+  width: auto !important;
+  object-fit: contain !important;
+  border: 3px solid #4CAF50 !important;
+  border-radius: 12px !important;
+  box-shadow: 0 6px 16px rgba(0,0,0,0.4) !important;
+}
+
+/* Hover effect para imágenes */
+.attachment-body img:hover {
+  transform: scale(1.02);
+  transition: transform 0.2s ease-in-out;
+  box-shadow: 0 6px 12px rgba(0,0,0,0.3) !important;
+}
+
+/* Container de attachments: más espacio y ancho completo */
+.attachment {
+  margin: 30px 0 !important;
+  padding: 20px !important;
+  background: #fafafa !important;
+  border-radius: 12px !important;
+  width: 100% !important;
+  max-width: 100% !important;
+}
+
+/* Contenedor del test result: ancho completo */
+.test-file-test,
+.test-case-annotation {
+  max-width: 100% !important;
+  width: 100% !important;
+}
+
+/* Títulos de attachments: más visibles con badge */
+.attachment-header {
+  font-size: 18px !important;
+  font-weight: 700 !important;
+  color: #1976d2 !important;
+  margin-bottom: 15px !important;
+  padding: 10px 15px !important;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%) !important;
+  color: white !important;
+  border-radius: 8px !important;
+  display: inline-block !important;
+  box-shadow: 0 4px 8px rgba(102, 126, 234, 0.3) !important;
+}
+
+/* Iconos de ambiente en nombres de attachments */
+.attachment-header:contains("[BETA]"),
+.attachment-header:contains("[ALPHA]"),
+.attachment-header:contains("[PROD]") {
+  background: linear-gradient(90deg, #4CAF50 0%, #45a049 100%) !important;
+  color: white !important;
+  padding: 8px 12px !important;
+  border-radius: 6px !important;
+  display: inline-block !important;
+}
+
+/* Grid de screenshots para comparación */
+.test-result-attachments {
+  display: grid !important;
+  grid-template-columns: repeat(auto-fit, minmax(400px, 1fr)) !important;
+  gap: 20px !important;
+  margin-top: 20px !important;
+}
+
+/* Expandir imágenes en modal (clic) */
+img.expanded {
+  max-width: 95vw !important;
+  max-height: 95vh !important;
+  width: auto !important;
+  height: auto !important;
+  position: fixed !important;
+  top: 50% !important;
+  left: 50% !important;
+  transform: translate(-50%, -50%) !important;
+  z-index: 9999 !important;
+  cursor: zoom-out !important;
+  box-shadow: 0 8px 32px rgba(0,0,0,0.5) !important;
+}
+
+/* Overlay oscuro al expandir imagen */
+.image-overlay {
+  position: fixed !important;
+  top: 0 !important;
+  left: 0 !important;
+  width: 100vw !important;
+  height: 100vh !important;
+  background: rgba(0,0,0,0.8) !important;
+  z-index: 9998 !important;
+  cursor: pointer !important;
+}
+
+/* Responsive: tablets y móviles */
+@media (max-width: 1024px) {
+  .attachment-body img {
+    max-width: 100% !important;
+  }
+  
+  .test-result-attachments {
+    grid-template-columns: 1fr !important;
+  }
+}
+
+/* Print styles: mantener calidad de imágenes */
+@media print {
+  .attachment-body img {
+    max-width: 100% !important;
+    page-break-inside: avoid !important;
+  }
+}

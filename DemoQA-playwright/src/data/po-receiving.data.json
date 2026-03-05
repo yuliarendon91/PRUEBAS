@@ -1,0 +1,116 @@
+{
+  "alpha": {
+    "poCreation": {
+      "vendor": {
+        "name": "Florexpo Central",
+        "value": "497"
+      },
+      "carrier": {
+        "searchText": "Florexpo",
+        "fallbackIndex": 0
+      },
+      "reference": "QA-PO-Receiving-Test",
+      "searchQuery": "Rose",
+      "productsToSelect": 2,
+      "quickFill": {
+        "customer": "COSTCO WHOLESALE",
+        "boxes": "10",
+        "cost": "12"
+      },
+      "landedCost": {
+        "searchQuery": "Rose",
+        "productIndexes": [1, 2]
+      }
+    },
+    "receiving": {
+      "navigation": {
+        "inventoryMenu": "Inventory",
+        "flowersSubmenu": "Flowers",
+        "poReceivingLink": "PO Receiving"
+      },
+      "search": {
+        "waitForTableLoad": 2000
+      },
+      "validation": {
+        "successMessage": "Purchase Order Received Successfully!",
+        "watermarkVisible": true
+      }
+    }
+  },
+  "beta": {
+    "poCreation": {
+      "vendor": {
+        "name": "Florexpo Central",
+        "value": "497"
+      },
+      "carrier": {
+        "searchText": "Florexpo",
+        "fallbackIndex": 0
+      },
+      "reference": "QA-PO-Receiving-Test",
+      "searchQuery": "Rose",
+      "productsToSelect": 2,
+      "quickFill": {
+        "customer": "COSTCO WHOLESALE",
+        "boxes": "10",
+        "cost": "12"
+      },
+      "landedCost": {
+        "searchQuery": "Rose",
+        "productIndexes": [1, 2]
+      }
+    },
+    "receiving": {
+      "navigation": {
+        "inventoryMenu": "Inventory",
+        "flowersSubmenu": "Flowers",
+        "poReceivingLink": "PO Receiving"
+      },
+      "search": {
+        "waitForTableLoad": 2000
+      },
+      "validation": {
+        "successMessage": "Purchase Order Received Successfully!",
+        "watermarkVisible": true
+      }
+    }
+  },
+  "prod": {
+    "poCreation": {
+      "vendor": {
+        "name": "Florexpo Central",
+        "value": "497"
+      },
+      "carrier": {
+        "searchText": "Florexpo",
+        "fallbackIndex": 0
+      },
+      "reference": "QA-PO-Receiving-Test",
+      "searchQuery": "Rose",
+      "productsToSelect": 2,
+      "quickFill": {
+        "customer": "COSTCO WHOLESALE",
+        "boxes": "10",
+        "cost": "12"
+      },
+      "landedCost": {
+        "searchQuery": "Rose",
+        "productIndexes": [1, 2]
+      }
+    },
+    "receiving": {
+      "navigation": {
+        "inventoryMenu": "Inventory",
+        "flowersSubmenu": "Flowers",
+        "poReceivingLink": "PO Receiving"
+      },
+      "search": {
+        "waitForTableLoad": 2000
+      },
+      "validation": {
+        "successMessage": "Purchase Order Received Successfully!",
+        "watermarkVisible": true
+      }
+    }
+  }
+}

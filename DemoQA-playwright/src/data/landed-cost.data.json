@@ -1,0 +1,89 @@
+{
+  "description": "Datos de prueba para el flujo de New PO con Landed Cost",
+  "alpha": {
+    "vendor": {
+      "name": "Florexpo Central",
+      "value": "497"
+    },
+    "carrier": {
+      "searchText": "Florexpo",
+      "fallbackIndex": 0
+    },
+    "reference": "Pruebas QA",
+    "searchQuery": "Rose",
+    "products": {
+      "searchCriteria": "All",
+      "titles": [
+        "80 CM RFA RED ROSE COSTCO",
+        "AL ASST COLOR ROSE VASE MDAY"
+      ]
+    },
+    "quickFill": {
+      "customer": "COSTCO WHOLESALE",
+      "boxes": "10",
+      "cost": "12"
+    },
+    "landedCost": {
+      "searchQuery": "Rose",
+      "products": [
+        {
+          "productIndex": 0,
+          "checkboxes": [1],
+          "lineNumberToSelect": 1
+        },
+        {
+          "productIndex": 1,
+          "checkboxes": [1, 2],
+          "lineNumberToSelect": 2
+        }
+      ]
+    },
+    "validation": {
+      "decimalPrecision": 0.0001,
+      "toleranceDescription": "4 decimales"
+    }
+  },
+  "beta": {
+    "vendor": {
+      "name": "Florexpo Central",
+      "value": "497"
+    },
+    "carrier": {
+      "searchText": "Florexpo",
+      "fallbackIndex": 0
+    },
+    "reference": "Pruebas QA",
+    "searchQuery": "Rose",
+    "products": {
+      "searchCriteria": "All",
+      "titles": [
+        "80 CM RFA RED ROSE COSTCO",
+        "AL ASST COLOR ROSE VASE MDAY"
+      ]
+    },
+    "quickFill": {
+      "customer": "COSTCO WHOLESALE",
+      "boxes": "10",
+      "cost": "12"
+    },
+    "landedCost": {
+      "searchQuery": "Rose",
+      "products": [
+        {
+          "productIndex": 0,
+          "checkboxes": [1],
+          "lineNumberToSelect": 1
+        },
+        {
+          "productIndex": 1,
+          "checkboxes": [1, 2],
+          "lineNumberToSelect": 2
+        }
+      ]
+    },
+    "validation": {
+      "decimalPrecision": 0.0001,
+      "toleranceDescription": "4 decimales"
+    }
+  }
+}

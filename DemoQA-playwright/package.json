@@ -1,0 +1,49 @@
+{
+  "name": "qa-automation-framework",
+  "version": "1.0.0",
+  "description": "Framework de automatización QA con Playwright + TypeScript",
+  "main": "index.js",
+  "scripts": {
+    "test": "playwright test --project=alpha",
+    "test:alpha": "playwright test --project=alpha",
+    "test:beta": "playwright test --project=beta",
+    "test:prod": "playwright test --project=prod",
+    "test:ui": "playwright test --ui",
+    "test:debug": "playwright test --debug",
+    "test:headed": "playwright test --headed",
+    "test:headed:alpha": "playwright test --headed --project=alpha",
+    "test:headed:beta": "playwright test --headed --project=beta",
+    "test:slow": "cross-env SLOW_MO=500 playwright test --project=alpha --headed",
+    "test:very-slow": "cross-env SLOW_MO=1000 playwright test --project=alpha --headed",
+    "enhance:report": "node scripts/enhance-report.js",
+    "report": "npm run enhance:report && playwright show-report",
+    "test:beta:report": "npm run test:beta && npm run report",
+    "test:alpha:report": "npm run test:alpha && npm run report",
+    "codegen": "playwright codegen",
+    "lint": "eslint src tests --ext .ts",
+    "lint:fix": "eslint src tests --ext .ts --fix",
+    "type-check": "tsc --noEmit",
+    "install:browsers": "playwright install --with-deps"
+  },
+  "keywords": [
+    "playwright",
+    "typescript",
+    "qa",
+    "automation",
+    "testing"
+  ],
+  "author": "QA Team",
+  "license": "MIT",
+  "devDependencies": {
+    "@playwright/test": "^1.40.0",
+    "@types/mssql": "^9.1.9",
+    "@types/node": "^20.0.0",
+    "@typescript-eslint/eslint-plugin": "^6.0.0",
+    "@typescript-eslint/parser": "^6.0.0",
+    "cross-env": "^10.1.0",
+    "dotenv": "^16.0.0",
+    "eslint": "^8.50.0",
+    "mssql": "^11.0.1",
+    "typescript": "^5.0.0"
+  }
+}

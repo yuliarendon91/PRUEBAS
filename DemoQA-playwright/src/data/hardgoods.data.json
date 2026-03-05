@@ -1,0 +1,35 @@
+{
+  "hardgoodTypes": [
+    {
+      "name": "Cardboards",
+      "integrationCode": "Cambio1"
+    },
+    {
+      "name": "Candles",
+      "integrationCode": "Cambio1"
+    },
+    {
+      "name": "Containers",
+      "integrationCode": "Cambio1"
+    },
+    {
+      "name": "Picks",
+      "integrationCode": "Cambio1"
+    },
+    {
+      "name": "Sleeves",
+      "integrationCode": "Cambio1"
+    },
+    {
+      "name": "Other Hardgoods",
+      "integrationCode": "Cambio1"
+    }
+  ],
+  "navigation": {
+    "menuPath": ["Menu", "Hardgoods", "Search"],
+    "expectedUrl": "/Hardgoods"
+  },
+  "expectedMessages": {
+    "successUpdate": "Successfully Updated"
+  }
+}

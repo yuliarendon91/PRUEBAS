@@ -1,0 +1,47 @@
+{
+  "alpha": {
+    "vendor": "Florexpo Central",
+    "carrier": "Florexpo",
+    "searchQuery": "Rose",
+    "productsToSelect": 2,
+    "quickFill": {
+      "customer": "COSTCO WHOLESALE",
+      "boxes": "10",
+      "cost": "12"
+    },
+    "landedCost": {
+      "productIndexes": [1, 2],
+      "codes": ["AIR", "OCEAN"]
+    }
+  },
+  "beta": {
+    "vendor": "Florexpo Central",
+    "carrier": "Florexpo",
+    "searchQuery": "Rose",
+    "productsToSelect": 2,
+    "quickFill": {
+      "customer": "COSTCO WHOLESALE",
+      "boxes": "10",
+      "cost": "12"
+    },
+    "landedCost": {
+      "productIndexes": [1, 2],
+      "codes": ["AIR", "OCEAN"]
+    }
+  },
+  "prod": {
+    "vendor": "Florexpo Central",
+    "carrier": "Florexpo",
+    "searchQuery": "Rose",
+    "productsToSelect": 2,
+    "quickFill": {
+      "customer": "COSTCO WHOLESALE",
+      "boxes": "10",
+      "cost": "12"
+    },
+    "landedCost": {
+      "productIndexes": [1, 2],
+      "codes": ["AIR", "OCEAN"]
+    }
+  }
+}
